@@ -1,16 +1,20 @@
-## Hi there 👋
+# Good morning, I'm IngramAngela490 🪐
 
-<!--
-**IngramAngela490/IngramAngela490** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Product engineer · Writing more Julia
 
-Here are some ideas to get you started:
+> Learning by breaking. | Test automation engineer • JavaScript & Node.js • native Slovak, learning Mandarin
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- side projects
+- type systems
+- distributed systems
+- `Swift`
+- `Kotlin`
+- `Python & pandas`
+- `HTML & CSS`
+- `Elixir`
+- Loves board games and manga
+- Will happily debate editor themes
+- 🔭 Currently building a static site generator
+- 💬 Ask me about debugging
+- ⚡ Enjoys cats
+- Speaks Latvian & Czech
